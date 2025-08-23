@@ -37,5 +37,5 @@ This repo contains:
 
 ### 1. Clone repo
 ```bash
-git clone https://github.com/yourusername/go-loadbalancer.git
-cd go-loadbalancer
+git clone https://github.com/Manichander12/load-balancer.git
+cd load-balancer
